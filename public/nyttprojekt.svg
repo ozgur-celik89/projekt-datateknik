@@ -1,0 +1,18 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 189 49" width="189" height="49">
+	<style>
+		tspan { white-space:pre } 
+		.t0 { font-size: 34px;fill: #ffffff;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.t1 { font-size: 34px;fill: #000000;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.s2 { fill: #000000 } 
+		.s3 { fill: #ffffff } 
+	</style>
+	<text id="" transform="translate(794,41)">
+	</text>
+	<text id="Bilify.se " transform="translate(5,11)">
+		<tspan x="0" y="25.8" class="t0">B</tspan><tspan  y="25.8" class="t0">i</tspan><tspan  y="25.8" class="t0">l</tspan><tspan  y="25.8" class="t0">i</tspan><tspan  y="25.8" class="t0">f</tspan><tspan  y="25.8" class="t0">y</tspan><tspan  y="25.8" class="t0">.</tspan><tspan  y="25.8" class="t0">s</tspan><tspan  y="25.8" class="t0">e</tspan><tspan  y="25.8" class="t1">
+</tspan>
+	</text>
+	<path id="Form 1" class="s2" d=""/>
+	<path id="Form 2" fill-rule="evenodd" class="s3" d="m161 44c-10.51 0-19-8.49-19-19 0-10.51 8.49-19 19-19 10.51 0 19 8.49 19 19 0 10.51-8.49 19-19 19z"/>
+	<path id="Form 3" fill-rule="evenodd" class="s2" d="m161.5 34c-4.7 0-8.5-3.8-8.5-8.5 0-4.7 3.8-8.5 8.5-8.5 4.7 0 8.5 3.8 8.5 8.5 0 4.7-3.8 8.5-8.5 8.5z"/>
+</svg>

@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f8dd;
+  color: #111111;
+}
+
+.sidhuvud {
+  background-color: #1f6fb2;
+  height: 90px;
+  padding: 0 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 30px;
+  text-decoration: none;
+}
+
+.meny {
+  display: flex;
+  gap: 90px;
+}
+
+.meny a {
+  color: #ffffff;
+  font-size: 26px;
+  text-decoration: none;
+}
+
+.meny a:hover {
+  text-decoration: underline;
+}
