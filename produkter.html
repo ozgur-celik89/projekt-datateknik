@@ -9,14 +9,25 @@
 </head>
 
 <body>
-  <header class="sidhuvud">
-    <a href="index.html" class="logo"><img src="public/nyttprojekt.svg" alt="Bilify.se"></a>
-    <nav class="meny">
-      <a href="index.html">Hem</a>
-      <a href="produkter.html">Produkter</a>
-      <a href="omoss.html">Om oss</a>
-    </nav>
-  </header>
+<header class="sidhuvud">
+  <a href="index.html" class="logo"><img src="public/nyttprojekt.svg" alt="Bilify.se"></a>
+
+  <button class="menu-btn open" id="open-menu" aria-label="Öppna menyn">
+    <span class="bars"></span>
+    <span class="bars"></span>
+    <span class="bars"></span>
+  </button>
+
+  <nav class="meny" id="nav-menu">
+    <button class="menu-btn close" id="close-menu" aria-label="Stäng menyn">
+      <span class="bars cross1"></span>
+      <span class="bars cross2"></span>
+    </button>
+    <a href="index.html">Hem</a>
+    <a href="produkter.html">Produkter</a>
+    <a href="omoss.html">Om oss</a>
+  </nav>
+</header>
 
 </body>
 
